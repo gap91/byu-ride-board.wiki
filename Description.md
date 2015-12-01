@@ -1,0 +1,1 @@
+The BYU Ride Board is a simple, responsive, ride board for round-trip excursions leaving from and returning to the Provo Area. The idea is for this web app to be the basis for an application that could be hosted by BYU in the future.
