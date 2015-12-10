@@ -6,10 +6,7 @@ Dashboard
 -Use Passport(or other tool) to login with Facebook
 -User messaging service (With disclaimer/warning)
 -Appx Trip Times
-
-Dashboard
 -Add a delete button so that you can remove trips from your dashboard
--Show your profile picture on your dashboard
 -Show profile pictures of the other people in the trips that you have on your dashboard
 -Add a communication page to the dashboard so that others can contact you through us
 
