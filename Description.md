@@ -4,7 +4,7 @@ The BYU Ride Board is a simple ride board for round-trip driving excursions leav
 * Home Page with Login & Register links
 * Login & Register functions
 * Dashboard 
-* displaying all of user's trips
+** Displays all of user's trips
 * If user has no trips displays help section to get started
 * Create Form 
 * allowing for new trips to be created
