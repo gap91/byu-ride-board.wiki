@@ -8,7 +8,7 @@ The BYU Ride Board is a simple ride board for round-trip driving excursions leav
 * Search Form - simple trip search with date and distance delimiters
 
 **Homepage:**
-The homepage 
+The homepage displays a simple description of the app. It also has a link to this wiki and a short disclaimer making sure we the creators are not liable for any mishaps.
 
 **Dashboard:**  
 The dashboard is a component that displays a welcome message and then all trips for a user. If a user has not trips (upon first registering) the dashboard displays the welcome message along with an invitation to search trips or create trips.
