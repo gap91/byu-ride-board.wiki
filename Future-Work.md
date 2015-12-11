@@ -14,7 +14,6 @@
 * -Specify trip origin (instead of all based at BYU)
 
 **Search**
-* -Button on result trips to add to user's dashboard
 * -Link in results to open in separate page
 * -Search origin and destination rather than assuming all origins are located in Provo
 
