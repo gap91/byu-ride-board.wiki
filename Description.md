@@ -26,7 +26,7 @@ The create form displays a form requiring users to enter information to create a
 
 
 **Search Form:**
-The search form has three fields to designate a destination, to designate results within a certain mile radius, and to designate a "leave by" date. The leave by date is the only optional field. Upon submit the search gets all trips and checks for trips matching the search criterion using the Google Maps Distance Matrix API for the mile radius check. The search form uses alerts to notify users of the status of their query. 
+The search form has three fields to designate a destination, to designate results within a certain mile radius, and to designate a "leave by" date. The leave by date is the only optional field. Upon submit the search gets all trips and checks for trips matching the search criterion using the Google Maps Distance Matrix API for the mile radius check. Upon displaying results the search form allows users to add a result to their dashboard to easily "watch" that trip. The search form uses alerts to notify users of the status of their query. 
 
 Search Form 
 ![Search Form](https://github.com/gap91/byu-ride-board/blob/master/screenshots/rideboard_search.jpg)
